@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">StepSpin!</string>
+    <string name="title_activity_main">StepSpin!</string>
+    <string name="package_name">com.twopy.stepspin</string>
+    <string name="custom_url_scheme">com.twopy.stepspin</string>
+</resources>
