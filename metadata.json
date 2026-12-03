@@ -1,0 +1,10 @@
+{
+  "name": "StepSpin!",
+  "description": "Game Android tracking langkah kaki (lari, jogging, jalan cepat) terhubung Google Maps dengan misi harian StepCoin, gacha kartu StepDex, dan penukaran kartu eksklusif.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

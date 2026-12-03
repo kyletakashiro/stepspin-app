@@ -1,0 +1,11 @@
+{
+  "appId": "com.twopy.stepspin",
+  "appName": "StepSpin!",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
